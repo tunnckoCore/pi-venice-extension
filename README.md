@@ -152,6 +152,20 @@ Project settings override global settings.
 }
 ```
 
+### Disabling tools example
+
+If you only want Venice models without any tools, set `tools` to `false`:
+
+```json
+{
+  "pi-venice": {
+    "tools": false
+  }
+}
+```
+
+When `tools` is `false` (the default is `true`), the extension will not register any Venice tools. Models and provider registration are unaffected.
+
 ### S3 / R2 output example
 
 Output generated images or videos to external S3-compatible storage:
