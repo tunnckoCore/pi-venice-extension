@@ -43,6 +43,7 @@ export function defaultState(): VeniceState {
           },
         },
       },
+      tools: true,
       lastRefreshStatus: "never",
     },
     models: [],

@@ -13,6 +13,7 @@ interface PiVeniceSettings {
     enabled?: string[];
     defaults?: Record<string, string>;
   };
+  tools?: boolean;
   output?: {
     rootDir?: string;
   };
@@ -251,6 +252,7 @@ export function applySettingsToGlobalState(state: VeniceState): VeniceState {
           },
         },
       },
+      tools: merged.tools ?? state.config.tools ?? true,
     },
   };
 
@@ -339,6 +341,7 @@ export function applySettingsToState(
           },
         },
       },
+      tools: merged.tools ?? state.config.tools ?? true,
     },
   };
 

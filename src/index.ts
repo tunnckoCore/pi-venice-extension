@@ -15,7 +15,11 @@ export default function (pi: ExtensionAPI) {
   runtime.eagerRegisterProvider();
 
   registerVeniceCommands(pi, runtime);
-  registerVeniceTools(pi, runtime);
+
+  const toolsEnabled = runtime.getState().config.tools !== false;
+  if (toolsEnabled) {
+    registerVeniceTools(pi, runtime);
+  }
 
   const restoreAndUpdate = async (ctx: any) => {
     // applyExtensionDefaults(import.meta.url, ctx);

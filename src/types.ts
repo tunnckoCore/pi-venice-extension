@@ -74,6 +74,7 @@ export interface VeniceState {
         s3?: VeniceS3FilesConfig;
       };
     };
+    tools: boolean;
     lastRefreshAt?: number;
     lastRefreshStatus: "never" | "ok" | "error";
     lastError?: string;
