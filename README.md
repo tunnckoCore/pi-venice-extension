@@ -164,7 +164,7 @@ If you only want Venice models without any tools, set `tools` to `false`:
 }
 ```
 
-When `tools` is `false` (the default is `true`), the extension will not register any Venice tools. Text models and provider registration are unaffected.
+When `tools` is `false` (the default is `true`), the extension will not register any Venice tools. Models and provider registration are unaffected.
 
 ### S3 / R2 output example
 
